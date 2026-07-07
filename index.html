@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CronParser — Cron İfadesi Çözümleyici</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>⏰ CronParser</h1>
+      <p>Cron ifadesini insanca açıklar ve bir sonraki çalışma zamanlarını hesaplar. Hiçbir bağımlılık kullanmaz.</p>
+    </header>
+
+    <div class="cron-input">
+      <input id="cron" type="text" value="*/15 9-17 * * 1-5" spellcheck="false" />
+    </div>
+
+    <div class="legend">
+      <span>dakika</span><span>saat</span><span>ayın günü</span><span>ay</span><span>haftanın günü</span>
+    </div>
+
+    <select id="presets"><option value="">— Örnek seç —</option></select>
+
+    <p id="error" class="error"></p>
+
+    <div id="human" class="human"></div>
+
+    <h3>Sonraki 5 çalışma</h3>
+    <ul id="next-runs" class="next-runs"></ul>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
